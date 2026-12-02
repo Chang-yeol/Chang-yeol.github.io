@@ -11,6 +11,8 @@
   {%- assign paper_url = entry.arxiv | strip | prepend: 'https://arxiv.org/abs/' -%}
 {%- elsif entry.url -%}
   {%- assign paper_url = entry.url | strip -%}
+{%- elsif entry.pdf -%}
+  {%- assign paper_url = entry.pdf | strip -%}
 {%- endif -%}
 {%- assign venue = entry.booktitle | default: entry.journal | strip_html | strip -%}
 {%- assign is_preprint = false -%}
@@ -30,8 +32,10 @@
   {%- endif %}
   {% if is_preprint -%}
     <em class="publication-venue">{{ venue }}</em>
+  {%- elsif entry.abbr -%}
+    <span class="publication-venue">({{ entry.abbr }}{% if entry.year %} {{ entry.year }}{% endif %})</span>
   {%- elsif venue != '' -%}
-    <span class="publication-venue">({% if venue_parts contains 'to appear' %}To appear in {% elsif entry.type == 'inproceedings' %}In {% endif %}{{ venue_parts | first }} {{ entry.year }}{% for note in venue_parts offset:1 %}{% unless note == 'to appear' %}, {{ note }}{% endunless %}{% endfor %})</span>
+    <span class="publication-venue">({{ venue_parts | first }}{% if entry.year %} {{ entry.year }}{% endif %}{% for note in venue_parts offset:1 %}{% unless note == 'to appear' %}, {{ note }}{% endunless %}{% endfor %})</span>
   {%- endif -%}
 </div>
 {%- assign separator = '' -%}

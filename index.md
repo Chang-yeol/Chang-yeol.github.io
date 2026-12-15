@@ -5,7 +5,7 @@ description: personal webpage
 ---
 
 Hello!
-I am a Ph.D. student in the [Combinatorial Optimization Lab](https://opt.yonsei.ac.kr/) at the Department of Computer Science and Engineering, College of Computing, Yonsei University, in Seoul, South Korea, advised by [Prof. Hyung-Chan An](https://opt.yonsei.ac.kr/hyungchan/).
+I am a Ph.D. student in the [Combinatorial Optimization Lab](https://opt.yonsei.ac.kr/) at the Department of Computer Science and Engineering, Yonsei University, in Seoul, South Korea, advised by [Prof. Hyung-Chan An](https://opt.yonsei.ac.kr/hyungchan/).
 I expect to graduate in February 2027.
 I received my B.S. in Computer Science and Engineering from Yonsei University in February 2021.
 
